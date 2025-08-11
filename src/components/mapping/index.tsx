@@ -15,9 +15,9 @@ const Mappin: FC<Props> = ({ data }) => {
       {data?.map((product: IProduct) => (
         <div
           key={product.id}
-          className="w-[240px] bg-white rounded-xl shadow hover:shadow-lg transition-all border border-gray-200 flex flex-col"
+          className="w-[240px] bg-white rounded-xl shadow hover:shadow-lg transition-all  border-gray-200 flex flex-col"
         >
-          <div className="w-[238px] h-[300px] relative flex items-center justify-center overflow-hidden rounded-t-xl">
+          <div className="w-[240px] h-[300px] relative flex items-center justify-center overflow-hidden rounded-t-xl">
             <img
               className="h-full   object-contain w-[300px] transition-transform duration-300 ease-in-out hover:scale-105 bg-[#f5f5f5]"
               src={product.thumbnail}
